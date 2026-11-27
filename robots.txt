@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://adconsultoria.com.br/sitemap.xml

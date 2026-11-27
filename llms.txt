@@ -1,0 +1,16 @@
+# AD Consultoria
+
+Consultoria de dados e gestão empresarial em Maringá, Paraná.
+
+- [Consultoria comercial](inteligencia-comercial/index.html): Onde suas vendas estão sendo perdidas?
+- [Análise de custos e rentabilidade](inteligencia-financeira/index.html): Quais vendas realmente deixam dinheiro no caixa?
+- [Painéis de gestão e Power BI](power-bi/index.html): Veja os números da empresa sem abrir dez planilhas.
+- [Recuperação de clientes e CRM](crm-e-recompra/index.html): Encontre clientes que podem voltar a comprar.
+- [Automação de relatórios](automacao-de-relatorios/index.html): Recupere o tempo gasto copiando e cruzando planilhas.
+- [Metas e planejamento comercial](planejamento-comercial/index.html): Transforme a meta do mês em um plano possível.
+- [Retorno de marketing](analise-de-marketing/index.html): Descubra quais canais trazem vendas, não apenas cliques.
+- [Organização de informações](organizacao-de-dados/index.html): Tenha cadastros e relatórios em que possa confiar.
+- [Estudos econômicos e de mercado](estudos-de-mercado/index.html): Avalie uma expansão antes de comprometer capital.
+- [Controle de recebimentos](recebiveis/index.html): Saiba quanto está em atraso e o que priorizar.
+- [Automação e inteligência artificial](automacao-e-ia/index.html): Simplifique tarefas administrativas com segurança.
+- [Consultoria empresarial recorrente](consultoria-recorrente/index.html): Tenha apoio para decidir com base em números.

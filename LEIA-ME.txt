@@ -1,0 +1,14 @@
+AD CONSULTORIA — GUIA DE PUBLICAÇÃO
+
+1. Abra index.html para visualizar o site localmente. Preserve todas as pastas.
+2. Adquira e confirme seu domínio e o direito de uso da marca AD Consultoria.
+3. Na pasta do site, execute (Python 3, sem dependências):
+   python configurar.py https://SEU-DOMINIO.com.br 55DDDNUMERO
+   Substitua os dois argumentos por valores reais. Isso ativa o WhatsApp e gera sitemap.xml, canonical e og:url. Não publique sem testar.
+4. Publique os arquivos e pastas estáticos na raiz de uma hospedagem que permita uso comercial. Não envie configurar.py nem este guia ao servidor público. As rotas /pasta/ devem servir /pasta/index.html.
+5. Teste navegação, calculadoras e envio pelo WhatsApp em celular e computador. A mensagem só é enviada quando o visitante confirma no WhatsApp; não existe banco de leads nem disparo automático.
+6. Verifique o domínio no Google Search Console e Bing Webmaster Tools. Envie sitemap.xml. Configure Google Business Profile somente se elegível, com informações reais. Não invente endereço nem avaliações.
+7. Revise política de privacidade, identificação do responsável, obrigações empresariais e profissionais aplicáveis, e acrescente contato oficial antes de publicar. Se adicionar analytics, revise transparência e consentimento conforme aplicável.
+8. Publique estudos próprios e cases autorizados, com fontes, autoria e datas. Os exemplos atuais são ilustrativos. Não use dados do empregador. Monitore impressões, consultas, leads e contratos; SEO e GEO não garantem posição nem citações.
+
+O site é estático, sem dependências externas. A página inicial tem 12 serviços, 6 segmentos, simulador e formulário. O conteúdo inclui 6 guias e 4 calculadoras adicionais. O arquivo llms.txt é experimental e não garante exposição em IA. Não há domínio, contato, CNPJ ou endereço inventados. O sitemap depende do domínio real e é gerado pelo configurador. Não há painel administrativo, analytics nem integração de CRM nesta versão.
